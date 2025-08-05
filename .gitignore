@@ -25,6 +25,7 @@ replay_pid*
 *.iml
 *.iws
 out/
+.qodo
 
 # Java
 *.class
